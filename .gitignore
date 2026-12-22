@@ -1,0 +1,61 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local configuration and caches
+.DS_Store
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.env
+.env.*
+!.env.example
+kaggle.json
+credentials.json
+*.pem
+*.key
+
+# Downloaded datasets and generated submissions
+data/
+datasets/
+mnist_data/
+PH2Dataset/
+LFW/
+train/
+test/
+*.zip
+*.rar
+*.tar.gz
+*.parquet
+/Homework1/game_of_thrones_*.csv
+sample_submission.csv
+new_submission.csv
+my_submission.csv
+submission*.csv
+
+# Training artifacts and downloaded models
+catboost_info/
+checkpoints/
+runs/
+wandb/
+results/
+styleclip_results/
+styleclip_weights/
+stylegan2-pytorch/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.weights
+*.cbm
+*.tfevents*
